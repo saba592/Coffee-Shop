@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\windowsformsapp14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|solutionrelative:windowsformsapp14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\windowsformsapp14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|solutionrelative:windowsformsapp14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\windowsformsapp14\\cartiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|solutionrelative:windowsformsapp14\\cartiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\windowsformsapp14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|solutionrelative:windowsformsapp14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\windowsformsapp14\\coffeeshopservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|solutionrelative:windowsformsapp14\\coffeeshopservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\windowsformsapp14\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|solutionrelative:windowsformsapp14\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\windowsformsapp14\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF50957E-B871-495D-A65B-36A7D334E061}|WindowsFormsApp14\\WindowsFormsApp14.csproj|solutionrelative:windowsformsapp14\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartIem.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\CartIem.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp14\\CartIem.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\CartIem.cs",
+              "RelativeToolTip": "WindowsFormsApp14\\CartIem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T15:03:06.214Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp14\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp14\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:58:01.8Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CoffeeShopService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\CoffeeShopService.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp14\\CoffeeShopService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\CoffeeShopService.cs",
+              "RelativeToolTip": "WindowsFormsApp14\\CoffeeShopService.cs",
+              "ViewState": "AgIAADwAAACAAAAAAAAmwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:57:20.533Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\IOrderService.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp14\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\IOrderService.cs",
+              "RelativeToolTip": "WindowsFormsApp14\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:56:53.92Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\Product.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp14\\Product.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\Product.cs",
+              "RelativeToolTip": "WindowsFormsApp14\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:56:12.485Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp14\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\Form1.cs",
+              "RelativeToolTip": "WindowsFormsApp14\\Form1.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAswH4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:55:23.303Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp14\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\WindowsFormsApp14\\WindowsFormsApp14\\Form1.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp14\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:55:02.991Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
